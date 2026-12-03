@@ -11,6 +11,10 @@ Lambda's CloudWatch logs and compares them with the ENA24 labels.
 
   python training/replay_dataset.py replay --per-class 150
   python training/replay_dataset.py evaluate <run-id>
+
+  # After retraining: replay the identical photos, then score all of them and the clean subset
+  python training/replay_dataset.py replay --from-run ena24-full --run-id ena24-full-v2
+  python training/replay_dataset.py evaluate ena24-full-v2 --only training/replay/ena24-full/clean_eval.json
 """
 
 import argparse
@@ -95,8 +99,11 @@ def pick(photos, per_class, other_per_class, seed):
 
 
 def cmd_replay(args, photos_bucket, session):
-    photos = load_labels(args.labels)
-    chosen = pick(photos, args.per_class, args.other_per_class, args.seed)
+    if args.from_run:  # the same photos, in the same order, for a like-for-like comparison
+        prev = json.loads((RUNS_DIR / args.from_run / "manifest.json").read_text())["photos"]
+        chosen = [(p["key"].rsplit("/", 1)[1], p["species"], p["label"]) for p in prev]
+    else:
+        chosen = pick(load_labels(args.labels), args.per_class, args.other_per_class, args.seed)
     run_id = args.run_id or f"ena24-{datetime.now():%Y%m%d-%H%M%S}"
     run_dir = RUNS_DIR / run_id
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -108,7 +115,7 @@ def cmd_replay(args, photos_bucket, session):
 
     src = boto3.client("s3", region_name=SOURCE_REGION, config=Config(signature_version=UNSIGNED))
     dst = session.client("s3")
-    manifest = {"run_id": run_id, "started": datetime.now().isoformat(), "photos": []}
+    manifest = {"run_id": run_id, "from_run": args.from_run, "started": datetime.now().isoformat(), "photos": []}
     interval = 1 / args.rate
     for n, (fname, species, label) in enumerate(chosen, 1):
         t0 = time.monotonic()
@@ -150,6 +157,13 @@ def cmd_evaluate(args, photos_bucket, session):
     manifest = json.loads((run_dir / "manifest.json").read_text())
     start_ms = int(datetime.fromisoformat(manifest["started"]).timestamp() * 1000) - 60_000
     results = fetch_results(session.client("logs"), args.run_id, start_ms)
+    suffix, subset_note = "", ""
+    if args.only:  # score just a subset of the photos, e.g. the clean evaluation list
+        only = Path(args.only)
+        keep = set(json.loads(only.read_text())["photos"])
+        manifest["photos"] = [p for p in manifest["photos"] if p["key"].rsplit("/", 1)[1] in keep]
+        suffix = f"-{only.stem}"
+        subset_note = f" Subset: {len(manifest['photos'])} photos listed in {only.name}."
 
     per = defaultdict(Counter)
     confusion = defaultdict(Counter)
@@ -184,7 +198,7 @@ def cmd_evaluate(args, photos_bucket, session):
     lines = [f"# Replay evaluation: {args.run_id}", "",
              f"ENA24 camera-trap photos replayed through the live pipeline "
              f"({manifest['started'][:16]} to {manifest.get('finished', '?')[:16]}). "
-             f"Uploaded {len(manifest['photos'])}, processed {len(processed)}.", "",
+             f"Scored {len(manifest['photos'])}, processed {len(processed)}.{subset_note}", "",
              "## Detection on the 9 trained classes (photo level)", "",
              "Correct = the true animal was among the detections (an alert naming the right animal). "
              "Wrong only = detections, but not the true animal. Missed = no detection, so no alert.", "",
@@ -213,13 +227,13 @@ def cmd_evaluate(args, photos_bucket, session):
             lines.append(f"| {m} | {statistics.median(v):.0f} | {pct(v, 95):.0f} | {max(v):.0f} | {len(v)} |")
 
     report = "\n".join(lines) + "\n"
-    (run_dir / "results.md").write_text(report, encoding="utf-8")
+    (run_dir / f"results{suffix}.md").write_text(report, encoding="utf-8")
     summary = {"run_id": args.run_id, "uploaded": len(manifest["photos"]), "processed": len(processed),
                "per_class": {k: dict(v) for k, v in per.items()},
                "confusion": {k: dict(v) for k, v in confusion.items()},
                "latency_ms": {m: {"p50": statistics.median(v), "p95": pct(v, 95), "max": max(v), "n": len(v)}
                               for m, v in lat.items() if v}}
-    (run_dir / "results.json").write_text(json.dumps(summary, indent=2))
+    (run_dir / f"results{suffix}.json").write_text(json.dumps(summary, indent=2))
     print(report)
     if len(processed) < len(manifest["photos"]):
         print(f"Note: {len(manifest['photos']) - len(processed)} photos not found in the logs yet; "
@@ -238,8 +252,10 @@ def main():
     r.add_argument("--rate", type=float, default=1.0, help="Uploads per second")
     r.add_argument("--seed", type=int, default=0)
     r.add_argument("--run-id")
+    r.add_argument("--from-run", help="Replay exactly the photos of an earlier run")
     e = sub.add_parser("evaluate", help="Score a finished replay from the Lambda's logs")
     e.add_argument("run_id")
+    e.add_argument("--only", help="JSON file with a 'photos' list of file names to score")
     args = p.parse_args()
 
     session = boto3.Session(region_name=args.region)

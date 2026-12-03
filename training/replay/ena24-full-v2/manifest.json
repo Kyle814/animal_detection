@@ -1,0 +1,8158 @@
+{
+ "run_id": "ena24-full-v2",
+ "from_run": "ena24-full",
+ "started": "2026-12-03T12:59:35.999725",
+ "photos": [
+  {
+   "key": "replay/ena24-full-v2/841.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3458.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1522.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/816.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6791.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1832.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1209.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/2071.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/4628.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6706.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3966.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5210.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/2019.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/7145.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/1446.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/9155.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/5453.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8456.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1812.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7090.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5320.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6589.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3312.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1741.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/414.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3685.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6621.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/59.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/561.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3163.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6027.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5520.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7266.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/3034.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6630.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1260.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3243.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5607.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3787.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/2365.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/4426.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/801.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/7658.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1336.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/884.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1932.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1717.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1197.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/7154.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/854.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1834.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/80.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/626.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/737.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3087.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7107.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3912.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4544.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3886.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5163.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5627.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7614.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/531.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5227.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/569.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1968.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3012.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/711.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1849.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7376.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/723.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/8434.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/115.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5868.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1120.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1524.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3885.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1669.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/998.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6125.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/8353.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5787.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3663.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3798.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3765.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3760.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6058.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3927.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/2570.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/1390.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3086.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5662.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7357.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/2318.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/4972.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/8665.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6752.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6962.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3424.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3820.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/577.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1911.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5390.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3168.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6929.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6668.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3666.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7415.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/6863.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4659.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3961.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/8415.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3697.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3731.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5905.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/4370.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3596.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1793.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6970.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/9296.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/8373.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1918.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/4583.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3584.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3516.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/4973.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/6847.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/838.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/8368.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1007.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5566.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3727.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3155.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/21.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3460.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1680.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/292.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5341.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1692.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7716.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3801.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/721.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3078.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6712.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/8449.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6859.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7104.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3880.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5139.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5852.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/180.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/7364.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/5582.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8245.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1695.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/8504.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/4999.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/9669.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/3286.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1874.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/696.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/8588.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5285.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1716.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3867.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6680.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7032.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1392.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/7283.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/6028.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/779.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1791.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6741.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/244.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/924.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/270.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/9067.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/3721.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/687.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/739.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5286.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3009.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/654.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1930.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1017.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1830.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5789.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/2282.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3129.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3887.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3868.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7005.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3115.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/322.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5194.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5503.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6997.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/100.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3957.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/8454.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/61.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/831.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3935.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/716.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5634.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7877.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/9571.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/1820.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7844.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/819.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1568.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7190.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/3809.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/960.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3215.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5912.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1801.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/361.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3041.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1718.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3098.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3152.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4476.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3905.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5638.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1676.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/796.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3971.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4388.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3793.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/568.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/17.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7408.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/7108.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5092.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/8374.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/242.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/7443.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/832.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/2213.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3837.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/879.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3231.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/9141.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/370.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/2374.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/6665.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5762.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1629.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6848.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1535.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/448.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3704.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3044.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4337.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/4431.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/7873.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1656.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3689.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4560.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1744.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7343.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/645.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3808.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6520.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5271.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5915.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/159.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/825.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/865.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6078.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1722.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6808.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4507.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/7748.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7087.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5480.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3221.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3714.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4584.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5594.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5728.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5118.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8235.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6115.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3381.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/2480.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/7608.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4332.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3429.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1613.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/749.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3492.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3698.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6928.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/793.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5652.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4642.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/7487.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3783.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6931.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/8388.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5704.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8853.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/3033.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/323.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/811.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1709.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/802.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3528.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/4421.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/2002.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/1682.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7604.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/856.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/2665.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/1289.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/2999.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6833.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1822.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3733.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1193.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/395.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6032.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1906.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/4662.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3922.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3968.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6645.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/858.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6639.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7973.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/691.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/8218.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/9288.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/4610.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3674.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5252.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/718.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6387.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3766.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1043.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5420.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/772.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3049.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7008.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1291.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/5000.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/707.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/946.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1198.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3079.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6855.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/2416.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/1214.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/4654.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3594.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3556.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1550.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6858.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6937.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6700.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/839.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/995.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3515.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3797.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5692.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3632.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1810.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5718.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5120.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3712.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4993.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/4991.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/5214.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3150.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/181.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1211.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/2994.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/2363.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3840.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1601.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1778.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6853.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/22.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1870.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3813.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1553.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5419.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1838.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1247.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/8798.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/5089.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/3050.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5819.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3522.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3006.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3693.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6873.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4338.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/109.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5935.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1926.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/2587.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/39.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3924.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6787.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3048.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/743.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/8463.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3081.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/692.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/833.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3065.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1835.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/665.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1359.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3687.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7322.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/3923.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6438.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1925.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1673.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1677.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/4333.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5486.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/693.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5240.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4449.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1033.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1652.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/714.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5822.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5308.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6726.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/746.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3025.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4742.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3743.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/477.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6420.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1560.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/67.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/760.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/7878.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3814.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6648.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3291.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5631.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/2133.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/5305.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5995.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6685.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5604.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/253.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3974.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6626.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6956.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5253.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3187.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3209.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5360.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5006.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/6620.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/935.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/139.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6721.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7128.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/823.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/820.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/4726.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/4537.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1218.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3680.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3799.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/443.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3641.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6940.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3069.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/2439.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/499.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/268.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/4992.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/5405.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/9648.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/9464.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/6839.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5231.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5748.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/706.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/7405.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/3841.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/947.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6617.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7541.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1756.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3829.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5384.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1497.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/402.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1797.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7235.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/8442.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1322.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/6689.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5533.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8376.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1827.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6895.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6443.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/122.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5203.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7225.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/3223.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/817.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6763.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4852.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/5362.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4543.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1782.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3792.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/2063.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/828.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3703.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7096.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5725.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7066.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/2984.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3126.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/907.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3811.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/8344.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3072.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7059.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6065.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6971.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/485.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5766.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1408.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3234.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1615.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3931.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7531.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/75.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3484.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1907.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1171.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/545.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/4575.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3838.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3548.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/4427.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1501.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6946.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/8457.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1823.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6836.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/168.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5326.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6076.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6768.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7347.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/2582.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/469.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3906.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/503.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/8459.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1732.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1380.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3638.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5301.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6499.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6568.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/4980.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/1841.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5479.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1920.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/4527.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3780.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/8346.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1278.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/1585.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/4700.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/761.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/9247.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/6805.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3298.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3951.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3064.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3032.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3138.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7166.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/7681.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3519.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/201.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/340.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1604.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6478.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1255.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/6099.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/9662.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/8462.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1754.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3017.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3250.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3174.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/8451.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/8414.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/887.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/9073.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/902.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/756.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/7091.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7360.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/435.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/4653.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5867.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/4466.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/140.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5209.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6825.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5603.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3953.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4978.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/308.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3253.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6969.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3942.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/8594.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3919.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7455.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7292.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/5238.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6800.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3110.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1082.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/738.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3695.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6955.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/280.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3502.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5904.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/415.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/2962.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6054.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3121.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3965.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5236.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/2075.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3391.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/4541.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/2991.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6342.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/4346.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5034.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/6924.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6113.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/701.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/789.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6942.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4462.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3853.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4418.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5190.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6204.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1066.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/786.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5803.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1701.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/676.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/762.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1343.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/541.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6975.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3536.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3105.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/8338.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6071.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3866.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/9297.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/487.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/2078.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/590.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3415.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5085.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/9483.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/7080.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3478.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3430.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6686.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/768.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/411.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/4671.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3932.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/9589.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/3073.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3771.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6638.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7351.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/710.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6295.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7626.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6345.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3884.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3926.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5527.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4979.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/5204.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5807.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7485.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7442.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/8089.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/4446.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6075.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3696.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7387.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/3938.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4988.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/3633.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5319.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3117.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4728.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1686.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/853.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3167.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3022.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4971.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/2222.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/8934.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/6030.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5052.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/866.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/799.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1876.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/4977.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/4620.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/223.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5502.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7028.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5982.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5262.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4644.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3005.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/9606.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/5540.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4678.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/2970.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3944.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5207.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/2959.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6250.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1690.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6908.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/781.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6713.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/43.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/34.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/246.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/177.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3828.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3846.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/2528.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3883.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3762.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3890.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/763.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3856.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/699.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/7291.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/852.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3125.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/663.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/918.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1916.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/697.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/859.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/7603.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/2998.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4637.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3054.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/8914.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/4677.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/670.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/2621.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/344.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/8469.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1170.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/128.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/4856.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/5601.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7693.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1927.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5007.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/5382.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8447.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5666.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/536.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/7252.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/4459.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1712.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/8740.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6827.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/2500.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/4925.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/6972.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7771.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3851.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/454.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/8335.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6072.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/794.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6797.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1864.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6909.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3186.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1010.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4986.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/717.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3936.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/2967.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7022.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1899.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7170.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/3159.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1856.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/618.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3903.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4655.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3214.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5592.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3670.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6813.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/296.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/7766.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/297.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6105.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7064.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3360.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/9094.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/3232.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/8090.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/860.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3239.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/206.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3127.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6095.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6846.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5053.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/4417.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/774.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3091.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1885.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6128.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/784.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1779.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5245.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3896.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1893.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/56.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/4562.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6644.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5309.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1507.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5097.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6523.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3543.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5750.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3111.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/748.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/425.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/9133.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/813.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6069.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5452.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1931.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/197.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/333.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/7039.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4744.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/325.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3523.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3144.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/2640.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3247.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6905.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/9536.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/3257.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3688.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/8637.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5054.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/6550.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8733.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7566.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1621.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6171.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7871.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6705.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/750.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5591.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3864.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3058.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/2269.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3031.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7460.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/771.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/605.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3212.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/606.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3042.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7045.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3550.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3818.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1020.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1647.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7384.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/4519.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/7040.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/612.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5981.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3827.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/8045.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3761.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6921.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6103.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3949.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5783.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4516.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1437.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3151.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/834.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1855.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3730.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4345.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3113.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1257.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/777.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/727.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1814.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7135.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/5225.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/9452.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/426.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3149.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7650.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3112.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1689.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/9331.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/846.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5119.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3869.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4598.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3665.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/4976.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/782.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1131.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6775.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6851.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5284.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/505.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3441.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1875.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3190.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5563.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8443.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3329.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/837.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3498.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3135.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6084.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1396.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1880.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/188.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3328.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/9046.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/7722.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/871.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/815.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/4989.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/3271.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/71.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1416.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3745.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1882.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1811.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6961.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1492.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6066.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3128.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6110.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3950.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5167.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6952.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/391.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3004.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3101.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/373.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/7124.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/5402.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4411.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/460.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3472.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/7374.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/751.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/8455.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6736.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6795.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6758.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1490.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/708.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/428.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1106.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6467.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3754.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6966.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5422.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/719.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1817.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3975.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3773.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/94.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/8440.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5716.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5498.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1965.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/349.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/8757.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/2519.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/5102.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/79.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/953.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5559.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1259.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/6610.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6777.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3901.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5669.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5169.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6374.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1760.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/2147.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/7141.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/5279.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3226.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1155.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1737.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3203.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4389.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3875.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1853.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1816.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1858.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1000.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3862.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1386.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/621.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6623.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4981.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/431.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/4538.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1093.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3290.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5434.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/9370.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/7456.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6653.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5044.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/3795.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/600.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3781.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7553.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5746.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/350.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6991.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5093.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/474.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1879.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5785.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6061.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/2988.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3450.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1435.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/106.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3036.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/90.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1301.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3907.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/861.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/8671.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1699.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1883.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6458.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1206.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3850.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3881.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3794.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6960.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3175.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3043.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4983.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/850.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6083.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1116.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3656.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/948.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/274.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5189.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4432.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6824.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/2311.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/1802.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6716.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6477.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1734.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3511.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5583.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5247.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8435.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/7575.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7075.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3297.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6896.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7623.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3192.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3879.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3008.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3823.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7061.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/2960.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4498.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/7085.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3313.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/804.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/824.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3803.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7472.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/8923.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/1548.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7941.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6889.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1296.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/954.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/2655.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3836.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1491.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/279.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/8108.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3732.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1315.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3179.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1752.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5575.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7330.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/1101.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3650.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1252.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/1674.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6708.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1253.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/1807.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3967.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/2076.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3870.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/496.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/7469.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5630.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3085.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/2974.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/2137.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/712.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1671.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/6055.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6086.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3383.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/8617.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3434.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/32.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5732.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1989.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/2983.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7093.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5593.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1713.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1238.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3059.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3046.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/571.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/826.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6647.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/9418.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/745.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1872.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3921.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1842.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3865.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1903.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6618.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6619.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1154.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/225.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3191.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3169.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3494.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6891.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/37.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7267.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/397.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/602.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6576.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/9011.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/6657.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5820.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1349.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/666.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5756.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7467.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3739.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/2992.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3937.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/311.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3531.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3847.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/423.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3963.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4749.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3228.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1633.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3933.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3120.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7683.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/616.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3170.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6663.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/2220.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3622.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/1845.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3067.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/843.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3156.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1626.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/8377.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3366.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5617.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6655.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1850.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1765.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/165.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3154.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/808.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1308.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/770.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1691.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5087.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/4667.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6788.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3928.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/227.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/2079.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/592.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5782.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7597.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1046.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3414.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3499.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/8898.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/730.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/4646.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3122.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3133.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3620.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5256.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1865.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/740.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3123.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1803.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/776.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6205.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5826.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/5478.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/703.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/108.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3852.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4640.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/780.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/4727.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/9580.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/8437.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/7056.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3618.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3225.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5275.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3900.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3863.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/7186.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/7945.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/396.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/788.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1750.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/8638.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5294.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8949.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/3716.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1958.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3898.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3861.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3664.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3372.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5272.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/8505.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1575.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1771.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1361.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3444.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/806.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6070.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/4633.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/4425.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/9570.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/3288.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/7646.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4351.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/166.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/9127.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/141.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/257.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3755.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3273.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5488.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3166.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6193.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/544.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1912.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5643.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/539.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1587.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5394.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3089.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6073.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3213.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/8229.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3083.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3408.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/390.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5033.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/5549.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6693.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/271.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5389.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6958.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1813.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3084.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1731.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/371.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5004.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/963.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5098.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/98.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3764.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3759.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/672.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1829.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5793.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1721.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3417.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/848.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/2035.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/5860.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3459.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/450.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1574.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3229.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7784.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5115.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1640.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5160.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/421.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3001.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6781.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3805.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3327.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/874.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/432.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/1950.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3791.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1340.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3854.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3849.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6207.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/5812.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4685.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3177.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6067.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6580.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/336.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3709.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1188.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/6719.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6948.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/8753.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/8121.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1751.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7481.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7745.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3775.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3164.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6852.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1821.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/753.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3726.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3603.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5366.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3180.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6565.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1866.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1149.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6283.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3136.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1265.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/1412.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7476.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5208.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1836.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/766.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/7558.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/8452.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/2459.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3333.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5509.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/4608.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/7083.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6080.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5246.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7191.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/6801.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6216.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3185.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3894.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/1784.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6699.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1660.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3021.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3583.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5094.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/92.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3146.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3196.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6812.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3201.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6631.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1327.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/6371.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1384.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/3295.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6157.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/205.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5454.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6945.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/8347.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/698.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/328.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6108.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/2419.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/1852.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/9029.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/836.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3204.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1739.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6470.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7069.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7457.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6199.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3784.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/8609.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/2957.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/221.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3807.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/554.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/2615.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/3182.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1745.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/6987.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/8466.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5300.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7286.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/5064.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/8902.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/6085.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/722.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6087.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3171.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1628.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3702.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/6770.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1368.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/1781.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5370.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6141.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3205.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3789.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/2980.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4609.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3227.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4367.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5916.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1847.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/1873.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/5565.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/7521.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6887.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3910.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/3230.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/7368.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/345.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3109.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/367.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5672.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/9479.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/7592.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3024.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3419.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5270.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3057.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/258.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6060.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3572.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3423.jpg",
+   "species": "Red Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/7373.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/3871.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/2348.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/5721.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/3143.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6875.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/2961.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1935.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7201.jpg",
+   "species": "Coyote",
+   "label": "other:Coyote"
+  },
+  {
+   "key": "replay/ena24-full-v2/483.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/278.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/9038.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/7520.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1683.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/3093.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3172.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5784.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6732.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/8343.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6702.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/7100.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6534.jpg",
+   "species": "Chicken",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/4530.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3788.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/792.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5447.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/2074.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/8298.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/733.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/28.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7450.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/282.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6806.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3952.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/4975.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/1076.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/1919.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7581.jpg",
+   "species": "Bobcat",
+   "label": "other:Bobcat"
+  },
+  {
+   "key": "replay/ena24-full-v2/1639.jpg",
+   "species": "Bird",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3074.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/2996.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/734.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1227.jpg",
+   "species": "Woodchuck",
+   "label": "other:Woodchuck"
+  },
+  {
+   "key": "replay/ena24-full-v2/4692.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/6767.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6919.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5809.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/9204.jpg",
+   "species": "American Black Bear",
+   "label": "other:American Black Bear"
+  },
+  {
+   "key": "replay/ena24-full-v2/3746.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/5088.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/1913.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/4982.jpg",
+   "species": "Horse",
+   "label": "other:Horse"
+  },
+  {
+   "key": "replay/ena24-full-v2/8439.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/5656.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/704.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6954.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/767.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/1963.jpg",
+   "species": "Virginia Opossum",
+   "label": "other:Virginia Opossum"
+  },
+  {
+   "key": "replay/ena24-full-v2/5155.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1783.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/7043.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/4696.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3920.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/515.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3960.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/578.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/3023.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/6670.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/929.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/403.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5806.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/234.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/6884.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/281.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/8102.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/7772.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/3859.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  },
+  {
+   "key": "replay/ena24-full-v2/8465.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6798.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/5451.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1039.jpg",
+   "species": "Eastern Chipmunk",
+   "label": "other:Eastern Chipmunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/4665.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/5927.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1808.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/844.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/6677.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/6779.jpg",
+   "species": "Domestic Cat",
+   "label": "cat"
+  },
+  {
+   "key": "replay/ena24-full-v2/3037.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5255.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/516.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5795.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/1804.jpg",
+   "species": "White_Tailed_Deer",
+   "label": "deer"
+  },
+  {
+   "key": "replay/ena24-full-v2/4501.jpg",
+   "species": "Grey Fox",
+   "label": "fox"
+  },
+  {
+   "key": "replay/ena24-full-v2/3088.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/5988.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/1516.jpg",
+   "species": "Wild Turkey",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/8301.jpg",
+   "species": "American Crow",
+   "label": "bird"
+  },
+  {
+   "key": "replay/ena24-full-v2/2077.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/473.jpg",
+   "species": "Eastern Fox Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/213.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/5482.jpg",
+   "species": "Dog",
+   "label": "dog"
+  },
+  {
+   "key": "replay/ena24-full-v2/6126.jpg",
+   "species": "Eastern Gray Squirrel",
+   "label": "squirrel"
+  },
+  {
+   "key": "replay/ena24-full-v2/2072.jpg",
+   "species": "Eastern Cottontail",
+   "label": "rabbit"
+  },
+  {
+   "key": "replay/ena24-full-v2/3233.jpg",
+   "species": "Striped Skunk",
+   "label": "skunk"
+  },
+  {
+   "key": "replay/ena24-full-v2/3915.jpg",
+   "species": "Northern Raccoon",
+   "label": "raccoon"
+  }
+ ],
+ "finished": "2026-12-03T13:27:15.008683"
+}

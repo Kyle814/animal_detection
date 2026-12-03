@@ -1,0 +1,156 @@
+{
+  "run_id": "ena24-full-v2",
+  "uploaded": 515,
+  "processed": 515,
+  "per_class": {
+    "rabbit": {
+      "n": 56,
+      "wrong_only": 23,
+      "correct": 22,
+      "missed": 11
+    },
+    "fox": {
+      "n": 62,
+      "correct": 45,
+      "wrong_only": 9,
+      "missed": 8
+    },
+    "raccoon": {
+      "n": 67,
+      "missed": 26,
+      "correct": 32,
+      "wrong_only": 9
+    },
+    "cat": {
+      "n": 60,
+      "wrong_only": 20,
+      "missed": 23,
+      "correct": 17
+    },
+    "squirrel": {
+      "n": 57,
+      "correct": 30,
+      "missed": 18,
+      "wrong_only": 9
+    },
+    "skunk": {
+      "n": 62,
+      "missed": 8,
+      "correct": 53,
+      "wrong_only": 1
+    },
+    "dog": {
+      "n": 60,
+      "correct": 18,
+      "missed": 28,
+      "wrong_only": 14
+    },
+    "deer": {
+      "n": 62,
+      "wrong_only": 27,
+      "missed": 17,
+      "correct": 18
+    },
+    "bird": {
+      "n": 29,
+      "correct": 27,
+      "missed": 2
+    }
+  },
+  "confusion": {
+    "rabbit": {
+      "raccoon": 5,
+      "squirrel": 24,
+      "fox": 7,
+      "rabbit": 22,
+      "(nothing)": 11,
+      "bird": 2,
+      "dog": 1
+    },
+    "fox": {
+      "fox": 45,
+      "bird": 1,
+      "skunk": 1,
+      "(nothing)": 8,
+      "rabbit": 1,
+      "cat": 3,
+      "deer": 1,
+      "raccoon": 2,
+      "dog": 1
+    },
+    "raccoon": {
+      "(nothing)": 26,
+      "raccoon": 32,
+      "fox": 5,
+      "skunk": 8,
+      "cat": 2,
+      "rabbit": 3,
+      "bird": 1
+    },
+    "cat": {
+      "fox": 16,
+      "(nothing)": 23,
+      "cat": 17,
+      "dog": 3,
+      "skunk": 1
+    },
+    "squirrel": {
+      "squirrel": 30,
+      "(nothing)": 18,
+      "bird": 6,
+      "skunk": 1,
+      "deer": 1,
+      "cat": 1,
+      "fox": 2
+    },
+    "skunk": {
+      "(nothing)": 8,
+      "skunk": 53,
+      "cat": 2,
+      "raccoon": 1,
+      "fox": 1
+    },
+    "dog": {
+      "dog": 18,
+      "(nothing)": 28,
+      "deer": 4,
+      "fox": 6,
+      "bird": 4,
+      "rabbit": 1
+    },
+    "deer": {
+      "fox": 7,
+      "(nothing)": 17,
+      "cat": 4,
+      "bird": 19,
+      "rabbit": 1,
+      "deer": 18
+    },
+    "bird": {
+      "bird": 27,
+      "squirrel": 4,
+      "(nothing)": 2,
+      "skunk": 1
+    }
+  },
+  "latency_ms": {
+    "EndToEndLatency": {
+      "p50": 1165.4759999999999,
+      "p95": 1525.134,
+      "max": 1674.315,
+      "n": 515
+    },
+    "InferenceLatency": {
+      "p50": 145.91781800004355,
+      "p95": 169.26260299999285,
+      "max": 204.36156899995694,
+      "n": 515
+    },
+    "DownloadLatency": {
+      "p50": 46.1034249999841,
+      "p95": 60.356692000141265,
+      "max": 94.05477399991469,
+      "n": 515
+    }
+  }
+}

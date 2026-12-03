@@ -1,0 +1,253 @@
+{
+  "run_id": "ena24-full-v2",
+  "uploaded": 1630,
+  "processed": 1630,
+  "per_class": {
+    "rabbit": {
+      "n": 150,
+      "correct": 96,
+      "wrong_only": 30,
+      "missed": 24
+    },
+    "fox": {
+      "n": 150,
+      "correct": 132,
+      "wrong_only": 9,
+      "missed": 9
+    },
+    "bird": {
+      "n": 150,
+      "correct": 134,
+      "missed": 14,
+      "wrong_only": 2
+    },
+    "cat": {
+      "n": 150,
+      "correct": 102,
+      "wrong_only": 21,
+      "missed": 27
+    },
+    "deer": {
+      "n": 150,
+      "correct": 102,
+      "wrong_only": 29,
+      "missed": 19
+    },
+    "other:Woodchuck": {
+      "n": 40,
+      "silent": 13,
+      "alerted": 27
+    },
+    "raccoon": {
+      "n": 150,
+      "missed": 35,
+      "correct": 103,
+      "wrong_only": 12
+    },
+    "dog": {
+      "n": 150,
+      "correct": 105,
+      "missed": 31,
+      "wrong_only": 14
+    },
+    "other:Virginia Opossum": {
+      "n": 40,
+      "silent": 8,
+      "alerted": 32
+    },
+    "other:Coyote": {
+      "n": 40,
+      "silent": 14,
+      "alerted": 26
+    },
+    "other:American Black Bear": {
+      "n": 40,
+      "silent": 17,
+      "alerted": 23
+    },
+    "squirrel": {
+      "n": 150,
+      "correct": 118,
+      "missed": 22,
+      "wrong_only": 10
+    },
+    "skunk": {
+      "n": 150,
+      "missed": 18,
+      "correct": 129,
+      "wrong_only": 3
+    },
+    "other:Bobcat": {
+      "n": 40,
+      "alerted": 32,
+      "silent": 8
+    },
+    "other:Eastern Chipmunk": {
+      "n": 40,
+      "silent": 31,
+      "alerted": 9
+    },
+    "other:Horse": {
+      "n": 40,
+      "alerted": 31,
+      "silent": 9
+    }
+  },
+  "confusion": {
+    "rabbit": {
+      "rabbit": 96,
+      "raccoon": 7,
+      "squirrel": 26,
+      "fox": 10,
+      "(nothing)": 24,
+      "bird": 2,
+      "cat": 1,
+      "dog": 1
+    },
+    "fox": {
+      "fox": 132,
+      "bird": 1,
+      "skunk": 1,
+      "(nothing)": 9,
+      "rabbit": 1,
+      "cat": 3,
+      "deer": 1,
+      "raccoon": 2,
+      "dog": 1
+    },
+    "bird": {
+      "bird": 134,
+      "(nothing)": 14,
+      "squirrel": 7,
+      "dog": 1,
+      "skunk": 1
+    },
+    "cat": {
+      "cat": 102,
+      "fox": 16,
+      "(nothing)": 27,
+      "dog": 3,
+      "skunk": 1,
+      "rabbit": 1
+    },
+    "deer": {
+      "deer": 102,
+      "fox": 9,
+      "(nothing)": 19,
+      "cat": 4,
+      "bird": 20,
+      "rabbit": 2,
+      "dog": 1
+    },
+    "other:Woodchuck": {
+      "(nothing)": 13,
+      "squirrel": 12,
+      "fox": 2,
+      "bird": 11,
+      "rabbit": 2,
+      "skunk": 1
+    },
+    "raccoon": {
+      "(nothing)": 35,
+      "raccoon": 103,
+      "fox": 9,
+      "skunk": 8,
+      "cat": 2,
+      "bird": 2,
+      "rabbit": 4
+    },
+    "dog": {
+      "dog": 105,
+      "(nothing)": 31,
+      "deer": 4,
+      "fox": 6,
+      "bird": 4,
+      "rabbit": 1
+    },
+    "other:Virginia Opossum": {
+      "(nothing)": 8,
+      "fox": 25,
+      "raccoon": 4,
+      "skunk": 4,
+      "cat": 1
+    },
+    "other:Coyote": {
+      "(nothing)": 14,
+      "cat": 5,
+      "deer": 3,
+      "rabbit": 1,
+      "fox": 15,
+      "dog": 2
+    },
+    "other:American Black Bear": {
+      "(nothing)": 17,
+      "cat": 5,
+      "dog": 7,
+      "skunk": 6,
+      "bird": 3,
+      "fox": 2,
+      "rabbit": 1
+    },
+    "squirrel": {
+      "squirrel": 118,
+      "(nothing)": 22,
+      "bird": 7,
+      "skunk": 1,
+      "deer": 1,
+      "cat": 1,
+      "fox": 2,
+      "dog": 1
+    },
+    "skunk": {
+      "(nothing)": 18,
+      "skunk": 129,
+      "fox": 3,
+      "cat": 2,
+      "bird": 1,
+      "raccoon": 1
+    },
+    "other:Bobcat": {
+      "deer": 1,
+      "raccoon": 3,
+      "(nothing)": 8,
+      "bird": 4,
+      "fox": 12,
+      "rabbit": 3,
+      "cat": 5,
+      "dog": 3,
+      "skunk": 3
+    },
+    "other:Eastern Chipmunk": {
+      "(nothing)": 31,
+      "squirrel": 1,
+      "bird": 8
+    },
+    "other:Horse": {
+      "deer": 23,
+      "bird": 1,
+      "dog": 7,
+      "(nothing)": 9,
+      "fox": 1
+    }
+  },
+  "latency_ms": {
+    "EndToEndLatency": {
+      "p50": 1153.295,
+      "p95": 1540.689,
+      "max": 7414.468,
+      "n": 1630
+    },
+    "InferenceLatency": {
+      "p50": 146.86904900008813,
+      "p95": 174.0017389999906,
+      "max": 5359.419184000004,
+      "n": 1630
+    },
+    "DownloadLatency": {
+      "p50": 46.24546700003407,
+      "p95": 61.78380000000061,
+      "max": 172.13089200004106,
+      "n": 1630
+    }
+  }
+}

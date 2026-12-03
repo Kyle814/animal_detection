@@ -30,6 +30,19 @@ python training/prepare_dataset.py --bucket animal-detection-photos-ACCOUNT_ID-R
 
 The background filter uses the stock model, so it can miss animals it doesn't know or small ones. Skim the `bg_*` images and delete any that contain an animal.
 
+### Add camera-trap photos
+
+Open Images photos are mostly daytime and well framed. Replaying ENA24 camera-trap photos through the pipeline (step 4) showed the model misses most animals in camera-trap shots, which include night IR, motion blur and small, distant animals. This step adds labeled ENA24 photos to the train and val splits in S3. The Open Images test split stays unchanged, so test mAP50 still compares with earlier models.
+
+```bash
+python training/add_camera_trap.py            # dry run: counts per class
+python training/add_camera_trap.py --apply
+```
+
+- Photos from the replay run (`--exclude-run`, default `ena24-full`) are never trained on.
+- Camera traps shoot in bursts, so neighbouring photos are near-duplicates. Each class's photo IDs are split 60/40: training photos come only from the early block, with a 10-ID gap at the boundary. The replay photos in the late block are written to `replay/ena24-full/clean_eval.json` as a clean evaluation subset.
+- Photos are copied straight from LILA's public bucket to S3. Don't run `upload-data` afterwards: `--delete` would remove them unless they are also in `training/dataset/`.
+
 ## 2. Upload and train on SageMaker
 
 ```bash
@@ -61,3 +74,17 @@ python training/count_false_alerts.py --bucket BUCKET --date 2026-12-01 \
 ```
 
 Look through the `flagged/` folders: every photo without a real animal is a false alert.
+
+## 4. Replay camera-trap photos through the live pipeline
+
+[replay_dataset.py](replay_dataset.py) uploads labeled ENA24 photos under `replay/` in the photos bucket. The Lambda processes them like phone photos but sends no alerts, and `evaluate` scores the results from its logs:
+
+```bash
+python training/replay_dataset.py replay --run-id ena24-full
+python training/replay_dataset.py evaluate ena24-full
+
+# After retraining: the identical photos, scored in full and on the clean subset
+python training/replay_dataset.py replay --from-run ena24-full --run-id ena24-full-v2
+python training/replay_dataset.py evaluate ena24-full-v2
+python training/replay_dataset.py evaluate ena24-full-v2 --only training/replay/ena24-full/clean_eval.json
+```

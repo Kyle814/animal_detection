@@ -96,6 +96,25 @@ Training and serving numbers:
 | Cold start (first photo on a new container) | ~5 s |
 | Lambda memory used | ~590 MB of 2,048 MB |
 
+### Camera-trap replay and retraining
+
+Open Images photos are clear and well framed. To test the model on photos that look like a real outdoor camera, 1,630 labeled [ENA24](https://lila.science/datasets/ena24detection) camera-trap photos were replayed through the live pipeline with alerts suppressed ([training/replay_dataset.py](training/replay_dataset.py)). The first model got the species right in only 21.9% of them and detected nothing in 61.3%.
+
+The model was then retrained (v2) with 1,704 ENA24 photos added ([training/add_camera_trap.py](training/add_camera_trap.py)). None of the replay photos were trained on. Camera traps shoot bursts of near-identical frames, so each class was also split by photo ID: the 515 replay photos later in the sequence than any training photo form a **clean** evaluation set. The identical photos were then replayed again.
+
+| ENA24 replay, photo level (threshold 0.5) | v1 | v2 |
+| --- | --- | --- |
+| **Clean set (515 photos): correct species** | 23.1% | **50.9%** |
+| Clean set: no detection | 60.0% | 27.4% |
+| All 1,350 photos of trained species: correct species | 21.9% | 75.6% |
+| All 1,350: no detection | 61.3% | 14.7% |
+| Untrained species (280 photos) that still alerted | 36.8% | 64.3% |
+| Open Images test mAP50 (same 328 images) | 0.755 | 0.763 |
+
+The clean-set number is the fair one. Photos from the full set can share a burst with training photos, which inflates the 75.6%. v2 now alerts on more untrained animals, such as opossum and bobcat, often under a similar-looking class like fox. For a backyard alert that's usually fine, but the species name is wrong. Per-class tables: [training/replay/](training/replay/).
+
+v2 training: 3,791 train images, 83.5 min trained / 30.9 min billed on `ml.g5.xlarge` spot. Replay latency (1,630 photos, 1 per second): upload → result p50 1.15 s, p95 1.54 s; inference p50 147 ms.
+
 ## Configuration
 
 Stack parameters (set as Lambda environment variables):
