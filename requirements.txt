@@ -1,0 +1,7 @@
+# torch/torchvision are installed separately from the CPU-only index (see Dockerfile).
+# NumPy/SciPy are pinned below 2.0 / 1.14 to stay compatible with the torch + ultralytics builds.
+numpy<2.0.0
+scipy<1.14.0
+ultralytics
+boto3
+opencv-python-headless

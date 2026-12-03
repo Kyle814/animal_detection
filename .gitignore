@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+runs/
+*.jpg
+*.jpeg
+*.png
+training/dataset/
+training/cache/
+flagged/
+false_alerts.csv
+training/models/

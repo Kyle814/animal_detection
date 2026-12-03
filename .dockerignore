@@ -1,0 +1,14 @@
+.git
+.gitignore
+.vscode
+.idea
+tests
+iam
+*.md
+ecr-lifecycle-policy.json
+__pycache__
+*.pyc
+.venv
+venv
+training
+infra

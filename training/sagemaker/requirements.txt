@@ -1,0 +1,2 @@
+# Installed by SageMaker on top of the PyTorch training container.
+ultralytics
