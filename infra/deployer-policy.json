@@ -1,0 +1,89 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "cloudformation:*",
+            "Resource": "arn:aws:cloudformation:*:*:stack/animal-detection/*"
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "cloudformation:ValidateTemplate",
+                "cloudformation:GetTemplateSummary",
+                "cloudformation:ListStacks"
+            ],
+            "Resource": "*"
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "iam:CreateRole", "iam:DeleteRole", "iam:GetRole", "iam:TagRole", "iam:UntagRole",
+                "iam:PutRolePolicy", "iam:DeleteRolePolicy", "iam:GetRolePolicy",
+                "iam:AttachRolePolicy", "iam:DetachRolePolicy", "iam:PassRole",
+                "iam:CreateUser", "iam:DeleteUser", "iam:GetUser", "iam:TagUser",
+                "iam:PutUserPolicy", "iam:DeleteUserPolicy", "iam:GetUserPolicy",
+                "iam:CreateAccessKey", "iam:DeleteAccessKey", "iam:ListAccessKeys"
+            ],
+            "Resource": [
+                "arn:aws:iam::*:role/animal-detection-*",
+                "arn:aws:iam::*:user/animal-detection-*"
+            ]
+        },
+        {
+            "Effect": "Allow",
+            "Action": "s3:*",
+            "Resource": [
+                "arn:aws:s3:::animal-detection-*",
+                "arn:aws:s3:::animal-detection-*/*"
+            ]
+        },
+        {
+            "Effect": "Allow",
+            "Action": "lambda:*",
+            "Resource": "arn:aws:lambda:*:*:function:animal-detection*"
+        },
+        {
+            "Effect": "Allow",
+            "Action": "sns:*",
+            "Resource": "arn:aws:sns:*:*:animal-detection-*"
+        },
+        {
+            "Effect": "Allow",
+            "Action": "ecr:*",
+            "Resource": "arn:aws:ecr:*:*:repository/animal-detection"
+        },
+        {
+            "Effect": "Allow",
+            "Action": "ecr:GetAuthorizationToken",
+            "Resource": "*"
+        },
+        {
+            "Effect": "Allow",
+            "Action": "logs:*",
+            "Resource": [
+                "arn:aws:logs:*:*:log-group:/aws/lambda/animal-detection*",
+                "arn:aws:logs:*:*:log-group:/aws/sagemaker/TrainingJobs*"
+            ]
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "sagemaker:CreateTrainingJob", "sagemaker:DescribeTrainingJob",
+                "sagemaker:StopTrainingJob", "sagemaker:AddTags"
+            ],
+            "Resource": "arn:aws:sagemaker:*:*:training-job/yolo-finetune-*"
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "sagemaker:ListTrainingJobs",
+                "servicequotas:GetServiceQuota", "servicequotas:ListServiceQuotas",
+                "servicequotas:RequestServiceQuotaIncrease",
+                "servicequotas:ListRequestedServiceQuotaChangeHistory",
+                "cloudwatch:GetMetricData", "cloudwatch:GetMetricStatistics", "cloudwatch:ListMetrics"
+            ],
+            "Resource": "*"
+        }
+    ]
+}

@@ -1,0 +1,4 @@
+# Local / Colab tools for fine-tuning. Not installed in the Lambda image.
+ultralytics
+fiftyone
+boto3
