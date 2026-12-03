@@ -70,6 +70,32 @@ python training/launch_training.py train --wait --deploy  # SageMaker spot GPU �
 
 The Lambda loads the new weights from S3 (`MODEL_S3_URI`), so deploying a model needs no image rebuild.
 
+## Results
+
+Fine-tuned YOLOv8n on 2,342 class-balanced Open Images photos across 9 backyard species (deer, raccoon, fox, squirrel, rabbit, skunk, cat, dog, bird). It ran as a SageMaker managed spot job on an `ml.g5.xlarge` (NVIDIA A10G), 100 epochs.
+
+| Split | Precision | Recall | mAP50 | mAP50-95 |
+| --- | --- | --- | --- | --- |
+| Validation (296 images) | 0.847 | 0.746 | 0.825 | 0.663 |
+| **Held-out test (328 images, never trained on)** | **0.747** | **0.693** | **0.755** | **0.591** |
+
+The same photos sent through the live pipeline, before and after fine-tuning:
+
+| Photo | Stock YOLOv8n (COCO) | Fine-tuned |
+| --- | --- | --- |
+| Deer | "cow" ×2 (0.64) | **deer (0.85)** |
+| Raccoon | "bear" (0.91) | **raccoon (0.93)** |
+
+Training and serving numbers:
+
+| | |
+| --- | --- |
+| Training time / billed time | 36.7 min / 13.4 min (**spot saved 63%**) |
+| Warm Lambda: download + inference | 83 ms + 190 ms (319 ms billed duration) |
+| Warm upload → alert (end to end) | ~1.6 s |
+| Cold start (first photo on a new container) | ~5 s |
+| Lambda memory used | ~590 MB of 2,048 MB |
+
 ## Configuration
 
 Stack parameters (set as Lambda environment variables):
