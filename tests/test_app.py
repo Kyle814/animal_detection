@@ -108,6 +108,16 @@ class LambdaHandlerTests(unittest.TestCase):
         self.assertEqual((bucket, key), ("artifacts", "models/job-1/best.pt"))
         fake_yolo.assert_called_once_with(local)
 
+    def test_replay_photos_are_measured_but_never_alert(self):
+        with mock.patch("builtins.print") as fake_print:
+            resp = self.run_with([box(16, 0.9)], s3_event("replay/run1/dog/1.jpg"))
+
+        app.sns_client.publish.assert_not_called()
+        self.assertEqual(json.loads(resp["body"])[0]["animals"], {"dog": 1})
+        (line,) = [json.loads(c.args[0]) for c in fake_print.call_args_list]  # no per-species line
+        self.assertEqual((line["Source"], line["Key"], line["Animals"]), ("replay", "replay/run1/dog/1.jpg", {"dog": 1}))
+        self.assertEqual((line["PhotosProcessed"], line["AlertsSent"]), (1, 0))
+
     def test_processes_every_record(self):
         self.run_with([box(15, 0.9)], s3_event("a.jpg", "b.png"))
         self.assertEqual(app.s3_client.download_file.call_count, 2)

@@ -38,6 +38,9 @@ MODEL_S3_URI = os.environ.get("MODEL_S3_URI", "")
 # Optional: include a temporary link to the photo in the alert.
 INCLUDE_IMAGE_LINK = os.environ.get("INCLUDE_IMAGE_LINK", "false").lower() == "true"
 IMAGE_LINK_EXPIRY_SECONDS = int(os.environ.get("IMAGE_LINK_EXPIRY_SECONDS", "86400"))
+# Photos under this prefix are processed and measured but never alert. Used to replay
+# labeled datasets through the live pipeline for evaluation (training/replay_dataset.py).
+REPLAY_PREFIX = os.environ.get("REPLAY_PREFIX", "replay/")
 
 s3_client = boto3.client("s3")
 sns_client = boto3.client("sns")
@@ -47,12 +50,13 @@ METRICS_NAMESPACE = os.environ.get("METRICS_NAMESPACE", "AnimalDetection")
 _model = None
 
 
-def emit_metrics(metrics, dimensions=None):
+def emit_metrics(metrics, dimensions=None, properties=None):
     """Publish CloudWatch metrics via Embedded Metric Format (a JSON log line).
 
     CloudWatch turns these log lines into metrics automatically, so no extra
     API calls, IAM permissions, or packages are needed.
     metrics: {name: (value, unit)}
+    properties: extra log-only fields (searchable in Logs Insights, not metrics)
     """
     dims = {"Service": "animal-detection", **(dimensions or {})}
     payload = {
@@ -66,6 +70,7 @@ def emit_metrics(metrics, dimensions=None):
                 }
             ],
         },
+        **(properties or {}),
         **dims,
         **{n: v for n, (v, _) in metrics.items()},
     }
@@ -155,19 +160,23 @@ def process_record(record):
     finally:
         os.remove(local_path)
 
-    if found:
+    replay = bool(REPLAY_PREFIX) and key.startswith(REPLAY_PREFIX)
+    alerted = bool(found) and not replay
+    if alerted:
         sns_client.publish(
             TopicArn=os.environ["SNS_TOPIC_ARN"],
             Message=build_message(found, bucket, key),
             Subject="Backyard Wildlife Alert",
         )
         logger.info("Alert sent for s3://%s/%s: %s", bucket, key, dict(found))
+    elif found:
+        logger.info("Replay photo, alert suppressed: s3://%s/%s: %s", bucket, key, dict(found))
     else:
         logger.info("No animals in s3://%s/%s", bucket, key)
 
     metrics = {
         "PhotosProcessed": (1, "Count"),
-        "AlertsSent": (1 if found else 0, "Count"),
+        "AlertsSent": (1 if alerted else 0, "Count"),
         "AnimalsDetected": (sum(found.values()), "Count"),
         "DownloadLatency": (download_ms, "Milliseconds"),
         "InferenceLatency": (inference_ms, "Milliseconds"),
@@ -177,8 +186,13 @@ def process_record(record):
     latency = seconds_since_upload(record)
     if latency is not None:
         metrics["EndToEndLatency"] = (latency * 1000, "Milliseconds")
-    emit_metrics(metrics)
-    for animal, count in found.items():
+    emit_metrics(metrics, properties={
+        "Source": "replay" if replay else "live",
+        "Key": key,
+        "Animals": dict(found),
+    })
+    # Per-species counts track real backyard visitors only, so replays don't skew them.
+    for animal, count in (found.items() if not replay else ()):
         emit_metrics({"Detections": (count, "Count")}, {"Animal": animal})
 
     return {"key": key, "animals": dict(found)}
